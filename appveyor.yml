@@ -82,7 +82,3 @@ artifacts:
 
 cache:
   - C:\RLibrary -> appveyor.yml
-
-notifications:
-  - provider: Slack
-    incoming_webhook: https://hooks.slack.com/services/REDACTED
